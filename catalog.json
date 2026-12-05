@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T20:47:00.814Z",
+  "updatedAt": "2026-12-05T21:22:37.745Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -44,20 +44,52 @@
           "durationSec": 24,
           "youtubeId": "K0ivYGj8Sv0",
           "youtubeUrl": "https://www.youtube.com/watch?v=K0ivYGj8Sv0",
-          "cover": "https://github.com/Pera-Labs/reelix-catalog/releases/download/media/the-funeral-guest-ep1-cover-d5ae2dca2110.jpg",
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep1-cover-d5ae2dca2110.jpg",
           "privacy": "public",
           "publishedAt": "2026-12-05T20:36:43+00:00",
-          "videoUrl": "https://github.com/Pera-Labs/reelix-catalog/releases/download/media/the-funeral-guest-ep1-cd074ca907c9.mp4"
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep1-cd074ca907c9.mp4"
         }
       ],
       "badge": "new",
-      "poster": "https://github.com/Pera-Labs/reelix-catalog/releases/download/media/the-funeral-guest-poster-69a17ed94f8b.jpg",
+      "poster": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-poster-69a17ed94f8b.jpg",
       "tags": [
         "Revenge",
         "Betrayal",
         "Mystery",
         "Cliffhanger"
       ]
+    },
+    {
+      "id": "the-heir-who-cleans",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Kneel!",
+          "durationSec": 37,
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep1-b3ad85cecea9.mp4",
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep1-cover-15f880388dd1.jpg",
+          "publishedAt": "2026-12-05T21:22:37.702Z"
+        }
+      ],
+      "title": "Kneel! The Cleaner Owns This Hotel",
+      "tagline": "They made her scrub the floor of the hotel her father built.",
+      "synopsis": "After her father's sudden death, hotel heiress Mara Quinn disappears into the housekeeping staff of her own family's flagship hotel to find out who pushed her out. Tonight the board reads the will, and the man who humiliates her every day is about to learn whose floor he is standing on.",
+      "categories": [
+        "ceo",
+        "revenge"
+      ],
+      "tags": [
+        "Hidden Identity",
+        "Billionaire",
+        "Revenge",
+        "Heiress"
+      ],
+      "palette": [
+        "#0b0d17",
+        "#c9a35a"
+      ],
+      "badge": "new",
+      "poster": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-poster-fe8b814b4f07.jpg"
     }
   ]
 }
