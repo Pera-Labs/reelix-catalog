@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T22:12:04.734Z",
+  "updatedAt": "2026-12-05T22:14:00.674Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -31,7 +31,8 @@
       "tagline": "Her husband buried her yesterday. Today she walks in.",
       "synopsis": "Nora Vance is believed dead. She walks into her own funeral and finds her husband Julian mourning beside Celeste, who is wearing Nora's ring. Someone is lying in that casket, and Nora is going to find out who.",
       "categories": [
-        "revenge"
+        "revenge",
+        "thriller"
       ],
       "palette": [
         "#0f0d12",
@@ -108,7 +109,6 @@
       "synopsis": "Lena Vasari has served tables at a failing Italian restaurant for six years, keeping her last name a secret from everyone. When a local boss comes to squeeze the owner one more time, he humiliates the one person in the room who has been waiting for this night. A convoy of black cars is already on its way.",
       "categories": [
         "thriller",
-        "ceo",
         "family",
         "revenge"
       ],
