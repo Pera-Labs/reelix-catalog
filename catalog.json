@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T21:30:31.825Z",
+  "updatedAt": "2026-12-05T22:12:04.734Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -90,6 +90,40 @@
       ],
       "badge": "new",
       "poster": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-poster-fe8b814b4f07.jpg"
+    },
+    {
+      "id": "the-dons-daughter",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Step Aside!",
+          "durationSec": 41,
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-dons-daughter-ep1-1817b442a5c4.mp4",
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-dons-daughter-ep1-cover-f29b709984ae.jpg",
+          "publishedAt": "2026-12-05T22:12:04.605Z"
+        }
+      ],
+      "title": "Step Aside! The Waitress Is the Don's Daughter",
+      "tagline": "He demanded protection money from the wrong waitress.",
+      "synopsis": "Lena Vasari has served tables at a failing Italian restaurant for six years, keeping her last name a secret from everyone. When a local boss comes to squeeze the owner one more time, he humiliates the one person in the room who has been waiting for this night. A convoy of black cars is already on its way.",
+      "categories": [
+        "thriller",
+        "ceo",
+        "family",
+        "revenge"
+      ],
+      "tags": [
+        "Mafia",
+        "Hidden Identity",
+        "Strong Heroine",
+        "Family Secret"
+      ],
+      "palette": [
+        "#120808",
+        "#c8352b"
+      ],
+      "badge": "new",
+      "poster": "https://pera-labs.github.io/reelix-catalog/media/the-dons-daughter-poster-92232579a3ec.jpg"
     }
   ]
 }
