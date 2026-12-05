@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T19:26:03+00:00",
+  "updatedAt": "2026-12-05T19:42:14.693Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -29,7 +29,7 @@
       "id": "the-funeral-guest",
       "title": "The Funeral Guest",
       "tagline": "Yesterday, my husband buried me.",
-      "synopsis": "She wakes up at her own funeral. He is crying, and a stranger wears her ring. Six episodes to find out who wanted her gone.",
+      "synopsis": "She wakes up at her own funeral. Her husband is crying, and a stranger is wearing her ring. One question: who is in the casket?",
       "categories": [
         "revenge",
         "thriller"
@@ -41,16 +41,18 @@
       "episodes": [
         {
           "number": 1,
-          "title": "The Funeral Guest | Episode 1",
+          "title": "The Funeral Guest",
           "durationSec": 23,
           "youtubeId": "Njry3Dq3Vi0",
           "youtubeUrl": "https://www.youtube.com/watch?v=Njry3Dq3Vi0",
-          "cover": "https://i.ytimg.com/vi/Njry3Dq3Vi0/hqdefault.jpg",
+          "cover": "https://github.com/Pera-Labs/reelix-catalog/releases/download/media/the-funeral-guest-ep1-cover.jpg",
           "privacy": "unlisted",
-          "publishedAt": "2026-12-05T19:26:03+00:00"
+          "publishedAt": "2026-12-05T19:26:03+00:00",
+          "videoUrl": "https://github.com/Pera-Labs/reelix-catalog/releases/download/media/the-funeral-guest-ep1.mp4"
         }
       ],
-      "badge": "new"
+      "badge": "new",
+      "poster": "https://github.com/Pera-Labs/reelix-catalog/releases/download/media/the-funeral-guest-poster.jpg"
     }
   ]
 }
