@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-05T19:26:03+00:00",
+  "featuredId": "the-funeral-guest",
+  "categories": [
+    {
+      "id": "revenge",
+      "title": "Revenge"
+    },
+    {
+      "id": "romance",
+      "title": "Romance"
+    },
+    {
+      "id": "ceo",
+      "title": "CEO"
+    },
+    {
+      "id": "thriller",
+      "title": "Thriller"
+    },
+    {
+      "id": "family",
+      "title": "Family"
+    }
+  ],
+  "series": [
+    {
+      "id": "the-funeral-guest",
+      "title": "The Funeral Guest",
+      "tagline": "Yesterday, my husband buried me.",
+      "synopsis": "She wakes up at her own funeral. He is crying, and a stranger wears her ring. Six episodes to find out who wanted her gone.",
+      "categories": [
+        "revenge",
+        "thriller"
+      ],
+      "palette": [
+        "#3A0F1E",
+        "#FF5D47"
+      ],
+      "episodes": [
+        {
+          "number": 1,
+          "title": "The Funeral Guest | Episode 1",
+          "durationSec": 23,
+          "youtubeId": "Njry3Dq3Vi0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=Njry3Dq3Vi0",
+          "cover": "https://i.ytimg.com/vi/Njry3Dq3Vi0/hqdefault.jpg",
+          "privacy": "unlisted",
+          "publishedAt": "2026-12-05T19:26:03+00:00"
+        }
+      ],
+      "badge": "new"
+    }
+  ]
+}
