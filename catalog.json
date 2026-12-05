@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T21:22:37.745Z",
+  "updatedAt": "2026-12-05T21:30:31.825Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -44,10 +44,10 @@
           "durationSec": 24,
           "youtubeId": "K0ivYGj8Sv0",
           "youtubeUrl": "https://www.youtube.com/watch?v=K0ivYGj8Sv0",
-          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep1-cover-d5ae2dca2110.jpg",
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep1-cover-9b582499e317.jpg",
           "privacy": "public",
           "publishedAt": "2026-12-05T20:36:43+00:00",
-          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep1-cd074ca907c9.mp4"
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep1-dea801c06be9.mp4"
         }
       ],
       "badge": "new",
@@ -66,8 +66,8 @@
           "number": 1,
           "title": "Kneel!",
           "durationSec": 37,
-          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep1-b3ad85cecea9.mp4",
-          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep1-cover-15f880388dd1.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep1-c75d387664cf.mp4",
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep1-cover-4dada053f7f5.jpg",
           "publishedAt": "2026-12-05T21:22:37.702Z"
         }
       ],
