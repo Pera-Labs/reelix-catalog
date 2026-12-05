@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T20:29:19.312Z",
+  "updatedAt": "2026-12-05T20:38:32.232Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -28,31 +28,36 @@
     {
       "id": "the-funeral-guest",
       "title": "The Funeral Guest",
-      "tagline": "Yesterday, my husband buried me.",
-      "synopsis": "She wakes up at her own funeral. Her husband is crying, and a stranger is wearing her ring. One question: who is in the casket?",
+      "tagline": "Her husband buried her yesterday. Today she walks in.",
+      "synopsis": "Nora Vance is believed dead. She walks into her own funeral and finds her husband Julian mourning beside Celeste, who is wearing Nora's ring. Someone is lying in that casket, and Nora is going to find out who.",
       "categories": [
-        "revenge",
-        "thriller"
+        "revenge"
       ],
       "palette": [
-        "#3A0F1E",
-        "#FF5D47"
+        "#0f0d12",
+        "#b9455a"
       ],
       "episodes": [
         {
           "number": 1,
           "title": "The Funeral Guest",
-          "durationSec": 23,
-          "youtubeId": "Njry3Dq3Vi0",
-          "youtubeUrl": "https://www.youtube.com/watch?v=Njry3Dq3Vi0",
-          "cover": "https://github.com/Pera-Labs/reelix-catalog/releases/download/media/the-funeral-guest-ep1-cover.jpg",
-          "privacy": "unlisted",
-          "publishedAt": "2026-12-05T19:26:03+00:00",
-          "videoUrl": "https://github.com/Pera-Labs/reelix-catalog/releases/download/media/the-funeral-guest-ep1.mp4"
+          "durationSec": 24,
+          "youtubeId": "K0ivYGj8Sv0",
+          "youtubeUrl": "https://www.youtube.com/watch?v=K0ivYGj8Sv0",
+          "cover": "https://github.com/Pera-Labs/reelix-catalog/releases/download/media/the-funeral-guest-ep1-cover-d5ae2dca2110.jpg",
+          "privacy": "public",
+          "publishedAt": "2026-12-05T20:36:43+00:00",
+          "videoUrl": "https://github.com/Pera-Labs/reelix-catalog/releases/download/media/the-funeral-guest-ep1-cd074ca907c9.mp4"
         }
       ],
       "badge": "new",
-      "poster": "https://github.com/Pera-Labs/reelix-catalog/releases/download/media/the-funeral-guest-poster.jpg"
+      "poster": "https://github.com/Pera-Labs/reelix-catalog/releases/download/media/the-funeral-guest-poster-2fbfc10df7c7.jpg",
+      "tags": [
+        "Revenge",
+        "Betrayal",
+        "Mystery",
+        "Cliffhanger"
+      ]
     }
   ]
 }
