@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T22:14:00.674Z",
+  "updatedAt": "2026-12-05T23:36:22.101Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -124,6 +124,37 @@
       ],
       "badge": "new",
       "poster": "https://pera-labs.github.io/reelix-catalog/media/the-dons-daughter-poster-92232579a3ec.jpg"
+    },
+    {
+      "id": "the-surgeon-they-mocked",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Hands Off!",
+          "durationSec": 43,
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-surgeon-they-mocked-ep1-298525828ceb.mp4",
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-surgeon-they-mocked-ep1-cover-b88c5cb13709.jpg",
+          "publishedAt": "2026-12-05T23:36:22.066Z"
+        }
+      ],
+      "title": "Hands Off! The Nurse You Mocked Is the Chief Surgeon",
+      "tagline": "Framed, fired, forgotten. Tonight the hospital needs her hands.",
+      "synopsis": "Three years ago, star surgeon Naomi Hart was framed for a fatal mistake and erased from medicine. Now she mops floors and fetches charts at the same hospital under a different job title, waiting for the one night the man who framed her cannot save the patient. Tonight is that night.",
+      "categories": [
+        "revenge"
+      ],
+      "tags": [
+        "Strong Heroine",
+        "Hidden Identity",
+        "Medical Drama",
+        "Revenge"
+      ],
+      "palette": [
+        "#061317",
+        "#3fb7c4"
+      ],
+      "badge": "new",
+      "poster": "https://pera-labs.github.io/reelix-catalog/media/the-surgeon-they-mocked-poster-5ecab240d04d.jpg"
     }
   ]
 }
