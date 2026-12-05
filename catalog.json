@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T23:36:22.101Z",
+  "updatedAt": "2026-12-05T23:48:54.115Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -155,6 +155,39 @@
       ],
       "badge": "new",
       "poster": "https://pera-labs.github.io/reelix-catalog/media/the-surgeon-they-mocked-poster-5ecab240d04d.jpg"
+    },
+    {
+      "id": "the-contract-husband",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "I Do!",
+          "durationSec": 37,
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep1-9b846c1fdfe2.mp4",
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep1-cover-c5f51f774f11.jpg",
+          "publishedAt": "2026-12-05T23:48:53.940Z"
+        }
+      ],
+      "title": "I Do! My Contract Husband Owns the Bank",
+      "tagline": "She married a stranger to save her bakery. He owns the bank.",
+      "synopsis": "Jenna Wells is hours from losing her family bakery when she agrees to a paper marriage with a quiet stranger who says he drives a delivery van. The bank manager who just humiliated her is about to find out who her new husband really is.",
+      "categories": [
+        "romance",
+        "ceo",
+        "revenge"
+      ],
+      "tags": [
+        "Contract Marriage",
+        "Love After Marriage",
+        "Billionaire",
+        "Hidden Identity"
+      ],
+      "palette": [
+        "#1c1410",
+        "#e0a25a"
+      ],
+      "badge": "new",
+      "poster": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-poster-c3cf12b643ba.jpg"
     }
   ]
 }
