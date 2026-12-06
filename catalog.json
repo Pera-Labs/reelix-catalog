@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T07:00:46.860Z",
+  "updatedAt": "2026-12-06T07:06:55.488Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -43,10 +43,10 @@
           "number": 1,
           "title": "The Funeral Guest",
           "durationSec": 24,
-          "youtubeId": "K0ivYGj8Sv0",
-          "youtubeUrl": "https://www.youtube.com/watch?v=K0ivYGj8Sv0",
+          "youtubeId": "v3yAsB6K3EQ",
+          "youtubeUrl": "https://www.youtube.com/watch?v=v3yAsB6K3EQ",
           "cover": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep1-cover-801e6bd6db81.jpg",
-          "privacy": "public",
+          "privacy": "unlisted",
           "publishedAt": "2026-12-05T20:36:43+00:00",
           "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep1-d343065d7615.mp4"
         },
