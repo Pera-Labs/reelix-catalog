@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T00:57:04.888Z",
+  "updatedAt": "2026-12-06T01:45:59.186Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -70,6 +70,14 @@
           "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep1-c75d387664cf.mp4",
           "cover": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep1-cover-4dada053f7f5.jpg",
           "publishedAt": "2026-12-05T21:22:37.702Z"
+        },
+        {
+          "number": 2,
+          "title": "The Empty Chair",
+          "durationSec": 35,
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep2-94f18f9aecd1.mp4",
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep2-cover-25430d356d03.jpg",
+          "publishedAt": "2026-12-06T01:45:59.149Z"
         }
       ],
       "title": "Kneel! The Cleaner Owns This Hotel",
