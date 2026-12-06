@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T01:45:59.186Z",
+  "updatedAt": "2026-12-06T02:24:06.298Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -110,6 +110,14 @@
           "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-dons-daughter-ep1-1817b442a5c4.mp4",
           "cover": "https://pera-labs.github.io/reelix-catalog/media/the-dons-daughter-ep1-cover-f29b709984ae.jpg",
           "publishedAt": "2026-12-05T22:12:04.605Z"
+        },
+        {
+          "number": 2,
+          "title": "The Seal",
+          "durationSec": 36,
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-dons-daughter-ep2-eaf2bb979592.mp4",
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-dons-daughter-ep2-cover-fb836f8e0d84.jpg",
+          "publishedAt": "2026-12-06T02:24:06.147Z"
         }
       ],
       "title": "Step Aside! The Waitress Is the Don's Daughter",
