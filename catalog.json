@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T18:31:36Z",
+  "updatedAt": "2026-12-06T18:45:53Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -96,7 +96,8 @@
               "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-surprise-ep02-tr-TR-4836eef08a0f.vtt",
               "title": "Son Sipariş"
             }
-          }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-surprise-ep02-hls/v1/master.m3u8"
         },
         {
           "number": 3,
@@ -116,7 +117,8 @@
               "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-surprise-ep03-tr-TR-b9110d77fb5e.vtt",
               "title": "Kalan Tek Satır"
             }
-          }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-surprise-ep03-hls/v1/master.m3u8"
         }
       ]
     },
