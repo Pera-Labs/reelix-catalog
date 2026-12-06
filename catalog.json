@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T20:23:31Z",
+  "updatedAt": "2026-12-06T22:02:03Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -265,6 +265,27 @@
           "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-dons-daughter-ep2-a228723428c2.mp4",
           "cover": "https://pera-labs.github.io/reelix-catalog/media/the-dons-daughter-ep2-cover-fb836f8e0d84.jpg",
           "publishedAt": "2026-12-06T02:24:06.147Z"
+        },
+        {
+          "number": 3,
+          "title": "The Second Seal",
+          "publishedAt": "2026-12-06T22:02:03Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-dons-daughter-ep03-cover-cd7d0a864eac.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-dons-daughter-ep03-en-eccdb13ae835.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-dons-daughter-ep03-en-eccdb13ae835.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-dons-daughter-ep03-en-US-3d5e9f7f534d.vtt",
+              "title": "The Second Seal"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-dons-daughter-ep03-tr-8ddc260f748b.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-dons-daughter-ep03-tr-TR-2e3a32305d85.vtt",
+              "title": "İkinci Mühür"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-dons-daughter-ep03-hls-bfbec2701519/master.m3u8"
         }
       ],
       "title": "Step Aside! The Waitress Is the Don's Daughter",
