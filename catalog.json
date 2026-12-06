@@ -75,7 +75,8 @@
               "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-tr-TR-00471a56fcbb.vtt",
               "title": "Nova’nın Sürprizi"
             }
-          }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-surprise-ep01-hls/v1/master.m3u8"
         },
         {
           "number": 2,
