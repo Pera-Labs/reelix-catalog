@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T02:24:06.298Z",
+  "updatedAt": "2026-12-06T03:31:30.792Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -151,6 +151,14 @@
           "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-surgeon-they-mocked-ep1-298525828ceb.mp4",
           "cover": "https://pera-labs.github.io/reelix-catalog/media/the-surgeon-they-mocked-ep1-cover-b88c5cb13709.jpg",
           "publishedAt": "2026-12-05T23:36:22.066Z"
+        },
+        {
+          "number": 2,
+          "title": "Play It",
+          "durationSec": 37,
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-surgeon-they-mocked-ep2-9f482b30f685.mp4",
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-surgeon-they-mocked-ep2-cover-63015360b977.jpg",
+          "publishedAt": "2026-12-06T03:31:30.792Z"
         }
       ],
       "title": "Hands Off! The Nurse You Mocked Is the Chief Surgeon",
