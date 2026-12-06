@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T19:50:53Z",
+  "updatedAt": "2026-12-06T20:23:31Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -204,6 +204,27 @@
           "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep2-0532b2b7beef.mp4",
           "cover": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep2-cover-ca688ddedc24.jpg",
           "publishedAt": "2026-12-06T01:45:59.149Z"
+        },
+        {
+          "number": 3,
+          "title": "The Night Auditor",
+          "publishedAt": "2026-12-06T20:23:31Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep03-cover-d7a5e466fd1a.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep03-en-1599a4368b85.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep03-en-1599a4368b85.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep03-en-US-cbac84b72eab.vtt",
+              "title": "The Night Auditor"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep03-tr-df643055908e.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep03-tr-TR-207cc89b14e9.vtt",
+              "title": "Gece Denetçisi"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep03-hls-4587b4e93cc3/master.m3u8"
         }
       ],
       "title": "Kneel! The Cleaner Owns This Hotel",
