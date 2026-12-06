@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T15:15:40.527Z",
+  "updatedAt": "2026-12-06T17:00:45Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -25,6 +25,60 @@
     }
   ],
   "series": [
+    {
+      "id": "nova-surprise",
+      "title": "Nova’s Surprise",
+      "categories": [
+        "family"
+      ],
+      "palette": [
+        "#202C27",
+        "#E9A96C"
+      ],
+      "badge": "new",
+      "tags": [
+        "Family",
+        "Kindness"
+      ],
+      "hero": "https://pera-labs.github.io/reelix-catalog/media/nova-banner-en-US-7560961305df.jpg",
+      "poster": "https://pera-labs.github.io/reelix-catalog/media/nova-poster-en-US-7a98de1b6a4e.jpg",
+      "synopsis": "Nova tries to keep a birthday promise to her mother. A simple act of kindness sets a bigger surprise in motion.",
+      "tagline": "One cupcake, one little secret.",
+      "localizations": {
+        "en-US": {
+          "title": "Nova’s Surprise",
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-poster-en-US-7a98de1b6a4e.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-banner-en-US-7560961305df.jpg"
+        },
+        "tr-TR": {
+          "title": "Nova’nın Sürprizi",
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-poster-tr-TR-c3ffc15d95cc.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-banner-tr-TR-d08749f7f98e.jpg"
+        }
+      },
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Nova’s Surprise",
+          "durationSec": 20,
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-en-c14700691e44.mp4",
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/nova-cover-3478e60646bb.jpg",
+          "publishedAt": "2026-12-06T17:00:45Z",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-en-c14700691e44.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-en-US-9a451b98ca59.vtt",
+              "title": "Nova’s Surprise"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-tr-e4ba721a2c70.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-tr-TR-00471a56fcbb.vtt",
+              "title": "Nova’nın Sürprizi"
+            }
+          }
+        }
+      ]
+    },
     {
       "id": "the-funeral-guest",
       "title": "The Funeral Guest",
