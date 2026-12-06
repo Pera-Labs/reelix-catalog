@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T18:45:53Z",
+  "updatedAt": "2026-12-06T19:50:53Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -154,6 +154,27 @@
           "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep2-81370114d3cc.mp4",
           "cover": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep2-cover-d18ca36fb634.jpg",
           "publishedAt": "2026-12-06T05:46:28.026Z"
+        },
+        {
+          "number": 3,
+          "title": "The Key",
+          "publishedAt": "2026-12-06T19:50:53Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep03-cover-d0174fddbe1d.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep03-en-d8749743c635.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep03-en-d8749743c635.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep03-en-US-2df7fcbed9c3.vtt",
+              "title": "The Key"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep03-tr-8c3d6de35a0c.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep03-tr-TR-51988ef43a70.vtt",
+              "title": "Anahtar"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep03-hls-1bd7741b1aea/master.m3u8"
         }
       ],
       "badge": "new",
