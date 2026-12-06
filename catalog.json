@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T17:00:45Z",
+  "updatedAt": "2026-12-06T18:31:36Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -74,6 +74,46 @@
               "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-tr-e4ba721a2c70.mp4",
               "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-tr-TR-00471a56fcbb.vtt",
               "title": "Nova’nın Sürprizi"
+            }
+          }
+        },
+        {
+          "number": 2,
+          "title": "The Last Order",
+          "publishedAt": "2026-12-06T18:31:36Z",
+          "durationSec": 31,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/nova-surprise-ep02-cover-d1969be235d8.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-surprise-ep02-en-d1f2c2c07309.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-surprise-ep02-en-d1f2c2c07309.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-surprise-ep02-en-US-c909574bcba4.vtt",
+              "title": "The Last Order"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-surprise-ep02-tr-56c244e976d6.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-surprise-ep02-tr-TR-4836eef08a0f.vtt",
+              "title": "Son Sipariş"
+            }
+          }
+        },
+        {
+          "number": 3,
+          "title": "One Line Left",
+          "publishedAt": "2026-12-06T18:31:36Z",
+          "durationSec": 31,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/nova-surprise-ep03-cover-a903f70162b9.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-surprise-ep03-en-aa807bfe40f6.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-surprise-ep03-en-aa807bfe40f6.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-surprise-ep03-en-US-5e98acf18d84.vtt",
+              "title": "One Line Left"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-surprise-ep03-tr-d1716d7b0d17.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/nova-surprise-ep03-tr-TR-b9110d77fb5e.vtt",
+              "title": "Kalan Tek Satır"
             }
           }
         }
