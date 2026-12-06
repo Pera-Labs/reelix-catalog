@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T22:02:03Z",
+  "updatedAt": "2026-12-06T22:44:09Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -327,6 +327,27 @@
           "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-surgeon-they-mocked-ep2-bde46e3e0f24.mp4",
           "cover": "https://pera-labs.github.io/reelix-catalog/media/the-surgeon-they-mocked-ep2-cover-63015360b977.jpg",
           "publishedAt": "2026-12-06T03:31:30.792Z"
+        },
+        {
+          "number": 3,
+          "title": "The Missing Minute",
+          "publishedAt": "2026-12-06T22:44:09Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-surgeon-they-mocked-ep03-cover-af5e349a5775.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-surgeon-they-mocked-ep03-en-3b8467458d8d.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-surgeon-they-mocked-ep03-en-3b8467458d8d.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-surgeon-they-mocked-ep03-en-US-67255781fcb6.vtt",
+              "title": "The Missing Minute"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-surgeon-they-mocked-ep03-tr-5784a26e27cb.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-surgeon-they-mocked-ep03-tr-TR-4f1f18a5ad6b.vtt",
+              "title": "Kayıp Dakika"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-surgeon-they-mocked-ep03-hls-ecc33e942025/master.m3u8"
         }
       ],
       "title": "Hands Off! The Nurse You Mocked Is the Chief Surgeon",
