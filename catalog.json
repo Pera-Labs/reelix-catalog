@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T23:48:54.115Z",
+  "updatedAt": "2026-12-06T00:57:04.888Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -188,6 +188,37 @@
       ],
       "badge": "new",
       "poster": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-poster-c3cf12b643ba.jpg"
+    },
+    {
+      "id": "reborn-at-the-altar",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Reborn!",
+          "durationSec": 39,
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep1-3fc87efc1a4c.mp4",
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep1-cover-c7860528428b.jpg",
+          "publishedAt": "2026-12-06T00:57:04.670Z"
+        }
+      ],
+      "title": "Reborn at the Altar! This Time I Walk Away",
+      "tagline": "She died betrayed. She woke up in her wedding dress.",
+      "synopsis": "Sophie Lang died alone in a hospital bed while her husband and her own sister signed away her life. She opens her eyes on the morning of her wedding, three years earlier, with every memory intact. This time she will not walk down the aisle. She will walk through them.",
+      "categories": [
+        "revenge"
+      ],
+      "tags": [
+        "Rebirth",
+        "Second Chance",
+        "Revenge",
+        "Betrayal"
+      ],
+      "palette": [
+        "#14090f",
+        "#d9a4b0"
+      ],
+      "badge": "new",
+      "poster": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-poster-5aa1ca3a94b9.jpg"
     }
   ]
 }
