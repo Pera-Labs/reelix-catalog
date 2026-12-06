@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T15:10:32.416Z",
+  "updatedAt": "2026-12-06T15:15:40.527Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -75,7 +75,7 @@
           "number": 1,
           "title": "Kneel!",
           "durationSec": 38,
-          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep1-54c611e50fdc.mp4",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep1-2623832be41f.mp4",
           "cover": "https://pera-labs.github.io/reelix-catalog/media/the-heir-who-cleans-ep1-cover-ea6e61744e24.jpg",
           "publishedAt": "2026-12-05T21:22:37.702Z"
         },
@@ -195,7 +195,7 @@
           "number": 1,
           "title": "I Do!",
           "durationSec": 37,
-          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep1-316957e27cb9.mp4",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep1-3f09d150329d.mp4",
           "cover": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep1-cover-c5f51f774f11.jpg",
           "publishedAt": "2026-12-05T23:48:53.940Z"
         },
@@ -244,7 +244,7 @@
           "number": 2,
           "title": "The Beneficiary",
           "durationSec": 32,
-          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep2-3a01b446553c.mp4",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep2-84a6834cf0a4.mp4",
           "cover": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep2-cover-efe51ad568e2.jpg",
           "publishedAt": "2026-12-06T04:45:21.748Z"
         }
