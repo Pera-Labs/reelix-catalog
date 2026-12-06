@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T03:31:30.792Z",
+  "updatedAt": "2026-12-06T04:08:20.204Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -190,6 +190,14 @@
           "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep1-9b846c1fdfe2.mp4",
           "cover": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep1-cover-c5f51f774f11.jpg",
           "publishedAt": "2026-12-05T23:48:53.940Z"
+        },
+        {
+          "number": 2,
+          "title": "Clause Nine",
+          "durationSec": 36,
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep2-74c252fd0ff3.mp4",
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep2-cover-23165bc27d80.jpg",
+          "publishedAt": "2026-12-06T04:08:19.953Z"
         }
       ],
       "title": "I Do! My Contract Husband Owns the Bank",
