@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T04:08:20.204Z",
+  "updatedAt": "2026-12-06T04:45:22.077Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -231,6 +231,14 @@
           "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep1-3fc87efc1a4c.mp4",
           "cover": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep1-cover-c7860528428b.jpg",
           "publishedAt": "2026-12-06T00:57:04.670Z"
+        },
+        {
+          "number": 2,
+          "title": "The Beneficiary",
+          "durationSec": 32,
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep2-648362e1a142.mp4",
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep2-cover-fed9c1214151.jpg",
+          "publishedAt": "2026-12-06T04:45:21.748Z"
         }
       ],
       "title": "Reborn at the Altar! This Time I Walk Away",
