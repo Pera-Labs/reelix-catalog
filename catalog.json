@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T22:44:09Z",
+  "updatedAt": "2026-12-06T23:54:00Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -387,6 +387,27 @@
           "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep2-26c1877bf180.mp4",
           "cover": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep2-cover-23165bc27d80.jpg",
           "publishedAt": "2026-12-06T04:08:19.953Z"
+        },
+        {
+          "number": 3,
+          "title": "The Hidden Receipt",
+          "publishedAt": "2026-12-06T23:54:00Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep03-cover-e090680d2efa.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep03-en-e18c40e788f8.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep03-en-e18c40e788f8.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep03-en-US-85a4f518f219.vtt",
+              "title": "The Hidden Receipt"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep03-tr-575ca87db2f3.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep03-tr-TR-d1debc53eb42.vtt",
+              "title": "Saklanan Makbuz"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-contract-husband-ep03-hls-5e4af09817cb/master.m3u8"
         }
       ],
       "title": "I Do! My Contract Husband Owns the Bank",
