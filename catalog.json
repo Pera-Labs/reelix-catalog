@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T04:45:22.077Z",
+  "updatedAt": "2026-12-06T05:46:28.152Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -49,6 +49,14 @@
           "privacy": "public",
           "publishedAt": "2026-12-05T20:36:43+00:00",
           "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep1-dea801c06be9.mp4"
+        },
+        {
+          "number": 2,
+          "title": "The Vestry",
+          "durationSec": 68,
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep2-efd7412b10e0.mp4",
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-funeral-guest-ep2-cover-d18ca36fb634.jpg",
+          "publishedAt": "2026-12-06T05:46:28.026Z"
         }
       ],
       "badge": "new",
