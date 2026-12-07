@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T03:02:54Z",
+  "updatedAt": "2026-12-07T04:36:24Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -25,6 +25,55 @@
     }
   ],
   "series": [
+    {
+      "id": "the-missing-third-seat",
+      "title": "The Missing Third Seat",
+      "categories": [
+        "thriller"
+      ],
+      "poster": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep01-poster-b760a21ead62.jpg",
+      "hero": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep01-banner-f4886848ff6c.jpg",
+      "palette": [
+        "#202C27",
+        "#E9A96C"
+      ],
+      "tagline": "Two berths. Three tickets. The train is already moving.",
+      "synopsis": "An overnight train attendant finds a third ticket in a sleeper built for two. The count is wrong, and a missing passenger may be closer than she thinks.",
+      "localizations": {
+        "en-US": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep01-poster-b760a21ead62.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep01-banner-f4886848ff6c.jpg"
+        },
+        "tr-TR": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep01-poster-b760a21ead62.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep01-banner-f4886848ff6c.jpg",
+          "title": "Kayıp Üçüncü Koltuk"
+        }
+      },
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Three Tickets",
+          "publishedAt": "2026-12-07T04:36:24Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep01-cover-c210baf5998b.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep01-en-bbd6b90036fa.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep01-en-bbd6b90036fa.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep01-en-US-5270f3aa48a3.vtt",
+              "title": "Three Tickets"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep01-tr-51ba2df14263.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep01-tr-TR-b732d975df2b.vtt",
+              "title": "Üç Bilet"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep01-hls-b421ba887176/master.m3u8"
+        }
+      ]
+    },
     {
       "id": "last-key-on-maple",
       "title": "The Last Key on Maple",
