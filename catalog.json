@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T12:49:29Z",
+  "updatedAt": "2026-12-07T13:40:17Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -25,6 +25,55 @@
     }
   ],
   "series": [
+    {
+      "id": "the-unclaimed-desk",
+      "title": "The Unclaimed Desk",
+      "categories": [
+        "thriller"
+      ],
+      "poster": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep01-poster-df3d44405e4f.jpg",
+      "hero": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep01-banner-884255b8fcbd.jpg",
+      "palette": [
+        "#202C27",
+        "#E9A96C"
+      ],
+      "tagline": "The desk had no owner. The letter had a name.",
+      "synopsis": "A junior records clerk finds an anonymous report inside an unclaimed desk. The name underlined in it belongs to her boss, and the date points to an older dispute.",
+      "localizations": {
+        "en-US": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep01-poster-df3d44405e4f.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep01-banner-884255b8fcbd.jpg"
+        },
+        "tr-TR": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep01-poster-df3d44405e4f.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep01-banner-884255b8fcbd.jpg",
+          "title": "Sahipsiz Masa"
+        }
+      },
+      "episodes": [
+        {
+          "number": 1,
+          "title": "The Anonymous Letter",
+          "publishedAt": "2026-12-07T13:40:17Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep01-cover-d706f63a7c49.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep01-en-3715da428947.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep01-en-3715da428947.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep01-en-US-7939c0757639.vtt",
+              "title": "The Anonymous Letter"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep01-tr-37c4a1f79229.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep01-tr-TR-653c3d51a265.vtt",
+              "title": "İsimsiz Mektup"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep01-hls-0553274ae179/master.m3u8"
+        }
+      ]
+    },
     {
       "id": "after-hours-at-roses",
       "title": "After Hours at Rose’s",
