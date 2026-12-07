@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T10:47:28Z",
+  "updatedAt": "2026-12-07T11:47:15Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -71,6 +71,27 @@
             }
           },
           "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep01-hls-49fcee72acdd/master.m3u8"
+        },
+        {
+          "number": 2,
+          "title": "The Recipe",
+          "publishedAt": "2026-12-07T11:47:15Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep02-cover-b26309b3e6bc.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep02-en-d7f8b67e2865.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep02-en-d7f8b67e2865.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep02-en-US-3853f8b0dd52.vtt",
+              "title": "The Recipe"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep02-tr-a9c085f199e5.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep02-tr-TR-c6167bea456f.vtt",
+              "title": "Tarif"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep02-hls-b6782ef37c9e/master.m3u8"
         }
       ]
     },
