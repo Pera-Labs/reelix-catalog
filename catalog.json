@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T06:48:16Z",
+  "updatedAt": "2026-12-07T08:36:38Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -71,6 +71,27 @@
             }
           },
           "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep01-hls-0009e60a6f03/master.m3u8"
+        },
+        {
+          "number": 2,
+          "title": "Below the Waterline",
+          "publishedAt": "2026-12-07T08:36:38Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep02-cover-b95e0614d416.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep02-en-9cd6ad484efa.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep02-en-9cd6ad484efa.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep02-en-US-19f465ad8361.vtt",
+              "title": "Below the Waterline"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep02-tr-ea23b08f8da3.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep02-tr-TR-098b92fd768c.vtt",
+              "title": "Su Çizgisinin Altında"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep02-hls-c0560c51a1f3/master.m3u8"
         }
       ]
     },
