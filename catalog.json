@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T00:37:10Z",
+  "updatedAt": "2026-12-07T01:36:22Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -25,6 +25,55 @@
     }
   ],
   "series": [
+    {
+      "id": "last-key-on-maple",
+      "title": "The Last Key on Maple",
+      "categories": [
+        "family"
+      ],
+      "poster": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep01-poster-49997294d9ab.jpg",
+      "hero": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep01-banner-d33c5d834189.jpg",
+      "palette": [
+        "#202C27",
+        "#E9A96C"
+      ],
+      "tagline": "The only key Silas left her went to a place she had never meant to see again.",
+      "synopsis": "Locksmith Lena Moreno reopens a late client's shop. A brass key bearing her childhood address sends her back to Maple Street and to people who may lose the only place they have left.",
+      "localizations": {
+        "en-US": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep01-poster-49997294d9ab.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep01-banner-d33c5d834189.jpg"
+        },
+        "tr-TR": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep01-poster-49997294d9ab.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep01-banner-d33c5d834189.jpg",
+          "title": "Maple Sokağı'nın Son Anahtarı"
+        }
+      },
+      "episodes": [
+        {
+          "number": 1,
+          "title": "The Tagged Key",
+          "publishedAt": "2026-12-07T01:36:22Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep01-cover-aa3658695207.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep01-en-bb22ce9cab30.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep01-en-bb22ce9cab30.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep01-en-US-3f337443fb39.vtt",
+              "title": "The Tagged Key"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep01-tr-8055139baf64.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep01-tr-TR-bcefbc92d878.vtt",
+              "title": "Etiketli Anahtar"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep01-hls-26b755c8e3ff/master.m3u8"
+        }
+      ]
+    },
     {
       "id": "nova-surprise",
       "title": "Nova’s Surprise",
