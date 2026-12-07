@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T17:08:39Z",
+  "updatedAt": "2026-12-07T17:23:37Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -71,6 +71,27 @@
             }
           },
           "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep01-hls-ceaadab11df5/master.m3u8"
+        },
+        {
+          "number": 2,
+          "title": "The Girl in the Photograph",
+          "publishedAt": "2026-12-07T17:23:37Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep02-cover-9f44f0cc2f65.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep02-en-7d2b6eff11d6.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep02-en-7d2b6eff11d6.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep02-en-US-c4a67177e615.vtt",
+              "title": "The Girl in the Photograph"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep02-tr-58aac7349fcb.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep02-tr-TR-cfeee2b1766a.vtt",
+              "title": "Fotoğraftaki Kız"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep02-hls-bad37beade3d/master.m3u8"
         }
       ]
     },
