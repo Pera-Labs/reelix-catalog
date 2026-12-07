@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T08:36:38Z",
+  "updatedAt": "2026-12-07T09:42:22Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -92,6 +92,27 @@
             }
           },
           "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep02-hls-c0560c51a1f3/master.m3u8"
+        },
+        {
+          "number": 3,
+          "title": "The Tuesday Watch",
+          "publishedAt": "2026-12-07T09:42:22Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep03-cover-32c61a7f6dfa.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep03-en-581356ba5a2a.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep03-en-581356ba5a2a.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep03-en-US-c66212c8b622.vtt",
+              "title": "The Tuesday Watch"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep03-tr-1482bd097ab2.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep03-tr-TR-f1b8a3f88e65.vtt",
+              "title": "Salı Nöbeti"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep03-hls-00d7c130aeac/master.m3u8"
         }
       ]
     },
