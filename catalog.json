@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T15:03:43Z",
+  "updatedAt": "2026-12-07T17:08:39Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -25,6 +25,55 @@
     }
   ],
   "series": [
+    {
+      "id": "paper-lantern-lease",
+      "title": "The Paper Lantern Lease",
+      "categories": [
+        "family"
+      ],
+      "poster": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep01-poster-ed6c61d18f93.jpg",
+      "hero": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep01-banner-0ec713b0e6b6.jpg",
+      "palette": [
+        "#202C27",
+        "#E9A96C"
+      ],
+      "tagline": "Someone had been paying the rent for forty years.",
+      "synopsis": "A market widow discovers someone she never thanked paid for her paper stand for forty years. An old photograph points her toward the person behind the payments.",
+      "localizations": {
+        "en-US": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep01-poster-ed6c61d18f93.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep01-banner-0ec713b0e6b6.jpg"
+        },
+        "tr-TR": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep01-poster-ed6c61d18f93.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep01-banner-0ec713b0e6b6.jpg",
+          "title": "Kâğıt Fenerin Kirası"
+        }
+      },
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Forty Years",
+          "publishedAt": "2026-12-07T17:08:39Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep01-cover-52d91310389a.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep01-en-1e3a3ed72b23.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep01-en-1e3a3ed72b23.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep01-en-US-662d781fca5b.vtt",
+              "title": "Forty Years"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep01-tr-f10e09237550.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep01-tr-TR-bd3123745fc0.vtt",
+              "title": "Kırk Yıl"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep01-hls-ceaadab11df5/master.m3u8"
+        }
+      ]
+    },
     {
       "id": "the-unclaimed-desk",
       "title": "The Unclaimed Desk",
