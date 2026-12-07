@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T04:36:24Z",
+  "updatedAt": "2026-12-07T04:43:26Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -71,6 +71,27 @@
             }
           },
           "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep01-hls-b421ba887176/master.m3u8"
+        },
+        {
+          "number": 2,
+          "title": "After the List",
+          "publishedAt": "2026-12-07T04:43:26Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep02-cover-ea156127de67.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep02-en-ffbac67f7496.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep02-en-ffbac67f7496.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep02-en-US-db725f88654d.vtt",
+              "title": "After the List"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep02-tr-6e93ebcf0727.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep02-tr-TR-4328b30ff747.vtt",
+              "title": "Liste Kapandıktan Sonra"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep02-hls-8c3d28d54fa9/master.m3u8"
         }
       ]
     },
