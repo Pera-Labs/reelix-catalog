@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T23:54:00Z",
+  "updatedAt": "2026-12-07T00:37:10Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -449,6 +449,27 @@
           "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep2-84a6834cf0a4.mp4",
           "cover": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep2-cover-efe51ad568e2.jpg",
           "publishedAt": "2026-12-06T04:45:21.748Z"
+        },
+        {
+          "number": 3,
+          "title": "The Date He Knew",
+          "publishedAt": "2026-12-07T00:37:10Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep03-cover-bd234bf1fa0a.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep03-en-54e88ddbdb79.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep03-en-54e88ddbdb79.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep03-en-US-4a58c056f62e.vtt",
+              "title": "The Date He Knew"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep03-tr-dffe10b12cb3.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep03-tr-TR-1d1136a5dbdf.vtt",
+              "title": "Bildiği Tarih"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/reborn-at-the-altar-ep03-hls-15d4c2e128d4/master.m3u8"
         }
       ],
       "title": "Reborn at the Altar! This Time I Walk Away",
