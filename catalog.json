@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T17:23:37Z",
+  "updatedAt": "2026-12-07T18:47:36Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -92,6 +92,27 @@
             }
           },
           "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep02-hls-bad37beade3d/master.m3u8"
+        },
+        {
+          "number": 3,
+          "title": "Made Together",
+          "publishedAt": "2026-12-07T18:47:36Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep03-cover-2a0c3805f808.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep03-en-09df1b987f8a.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep03-en-09df1b987f8a.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep03-en-US-d12693678fd3.vtt",
+              "title": "Made Together"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep03-tr-0b244ff48dd2.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep03-tr-TR-c95984f4fe80.vtt",
+              "title": "Birlikte Yaptık"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/paper-lantern-lease-ep03-hls-8bcd9fa3bc17/master.m3u8"
         }
       ]
     },
