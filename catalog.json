@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T13:40:17Z",
+  "updatedAt": "2026-12-07T15:03:43Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -71,6 +71,48 @@
             }
           },
           "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep01-hls-0553274ae179/master.m3u8"
+        },
+        {
+          "number": 2,
+          "title": "The Older Date",
+          "publishedAt": "2026-12-07T15:03:43Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep02-cover-1bc794979a1c.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep02-en-8d9106c20080.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep02-en-8d9106c20080.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep02-en-US-3f40e4fd6554.vtt",
+              "title": "The Older Date"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep02-tr-2b0c9e58960d.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep02-tr-TR-d0675c9254b0.vtt",
+              "title": "Eski Tarih"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep02-hls-ec3e20a0b0b4/master.m3u8"
+        },
+        {
+          "number": 3,
+          "title": "The Repair Ticket",
+          "publishedAt": "2026-12-07T15:03:43Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep03-cover-c38e5401d137.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep03-en-1dd0000462f9.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep03-en-1dd0000462f9.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep03-en-US-f4331611396c.vtt",
+              "title": "The Repair Ticket"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep03-tr-6b1874e231c5.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep03-tr-TR-677c6e067020.vtt",
+              "title": "Onarım Fişi"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-unclaimed-desk-ep03-hls-976d8ccd7a54/master.m3u8"
         }
       ]
     },
