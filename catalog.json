@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T05:38:34Z",
+  "updatedAt": "2026-12-07T06:48:16Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -25,6 +25,55 @@
     }
   ],
   "series": [
+    {
+      "id": "saltwater-ledger",
+      "title": "The Saltwater Ledger",
+      "categories": [
+        "thriller"
+      ],
+      "poster": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep01-poster-0d9c077df07d.jpg",
+      "hero": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep01-banner-0bcba7807227.jpg",
+      "palette": [
+        "#202C27",
+        "#E9A96C"
+      ],
+      "tagline": "The date is new. The handwriting should be impossible.",
+      "synopsis": "A fisherman recognizes his father's handwriting on a marina invoice dated years after his death. The paid berth and a locker at the harbor hold the next clues.",
+      "localizations": {
+        "en-US": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep01-poster-0d9c077df07d.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep01-banner-0bcba7807227.jpg"
+        },
+        "tr-TR": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep01-poster-0d9c077df07d.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep01-banner-0bcba7807227.jpg",
+          "title": "Tuzlu Su Defteri"
+        }
+      },
+      "episodes": [
+        {
+          "number": 1,
+          "title": "The Invoice",
+          "publishedAt": "2026-12-07T06:48:16Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep01-cover-73b2b05cf8d5.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep01-en-2fd76a04d8c7.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep01-en-2fd76a04d8c7.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep01-en-US-7198174f48aa.vtt",
+              "title": "The Invoice"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep01-tr-b7ccebe39325.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep01-tr-TR-8e76a737f391.vtt",
+              "title": "Fatura"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/saltwater-ledger-ep01-hls-0009e60a6f03/master.m3u8"
+        }
+      ]
+    },
     {
       "id": "the-missing-third-seat",
       "title": "The Missing Third Seat",
