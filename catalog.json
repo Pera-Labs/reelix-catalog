@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T02:53:04Z",
+  "updatedAt": "2026-12-07T03:02:54Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -92,6 +92,27 @@
             }
           },
           "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep02-hls-2376cf541247/master.m3u8"
+        },
+        {
+          "number": 3,
+          "title": "The Signed Copy",
+          "publishedAt": "2026-12-07T03:02:54Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep03-cover-ebf88674cdcb.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep03-en-a1b4ca21b06a.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep03-en-a1b4ca21b06a.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep03-en-US-718c1745e270.vtt",
+              "title": "The Signed Copy"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep03-tr-f43e377a937c.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep03-tr-TR-c521d3f8435c.vtt",
+              "title": "İmzalı Nüsha"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep03-hls-98f6ae46054c/master.m3u8"
         }
       ]
     },
