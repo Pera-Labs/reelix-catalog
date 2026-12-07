@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T01:36:22Z",
+  "updatedAt": "2026-12-07T02:53:04Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -71,6 +71,27 @@
             }
           },
           "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep01-hls-26b755c8e3ff/master.m3u8"
+        },
+        {
+          "number": 2,
+          "title": "Until Midnight",
+          "publishedAt": "2026-12-07T02:53:04Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep02-cover-b2ddd2877e05.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep02-en-05502ce91e48.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep02-en-05502ce91e48.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep02-en-US-4438ba43ed04.vtt",
+              "title": "Until Midnight"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep02-tr-0c4d7eb67542.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep02-tr-TR-f9498c4f7bdc.vtt",
+              "title": "Gece Yarısına Kadar"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/last-key-on-maple-ep02-hls-2376cf541247/master.m3u8"
         }
       ]
     },
