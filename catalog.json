@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T11:47:15Z",
+  "updatedAt": "2026-12-07T12:49:29Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -92,6 +92,27 @@
             }
           },
           "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep02-hls-b6782ef37c9e/master.m3u8"
+        },
+        {
+          "number": 3,
+          "title": "Both Names",
+          "publishedAt": "2026-12-07T12:49:29Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep03-cover-496da0087f73.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep03-en-0a9ced6a1188.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep03-en-0a9ced6a1188.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep03-en-US-52c75dbcf2ef.vtt",
+              "title": "Both Names"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep03-tr-b7da4300fb20.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep03-tr-TR-5bffcbc70162.vtt",
+              "title": "İki İsim"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep03-hls-23951b57763f/master.m3u8"
         }
       ]
     },
