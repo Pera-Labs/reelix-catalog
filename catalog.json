@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T04:43:26Z",
+  "updatedAt": "2026-12-07T05:38:34Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -92,6 +92,27 @@
             }
           },
           "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep02-hls-8c3d28d54fa9/master.m3u8"
+        },
+        {
+          "number": 3,
+          "title": "The Emergency Stock",
+          "publishedAt": "2026-12-07T05:38:34Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep03-cover-31dab5a26f40.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep03-en-17403fe2e753.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep03-en-17403fe2e753.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep03-en-US-3a7f3ddcdea9.vtt",
+              "title": "The Emergency Stock"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep03-tr-f2fd5df8bfc0.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep03-tr-TR-0db3cd26539e.vtt",
+              "title": "Yedek Yazıcının Kâğıdı"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-missing-third-seat-ep03-hls-e1d550153821/master.m3u8"
         }
       ]
     },
