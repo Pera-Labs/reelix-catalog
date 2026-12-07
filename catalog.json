@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T09:42:22Z",
+  "updatedAt": "2026-12-07T10:47:28Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -25,6 +25,55 @@
     }
   ],
   "series": [
+    {
+      "id": "after-hours-at-roses",
+      "title": "After Hours at Rose’s",
+      "categories": [
+        "romance"
+      ],
+      "poster": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep01-poster-e23366a212c0.jpg",
+      "hero": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep01-banner-446d7cd3c0a7.jpg",
+      "palette": [
+        "#202C27",
+        "#E9A96C"
+      ],
+      "tagline": "The last slice always has the same customer.",
+      "synopsis": "Pastry chef Mira learns that the quiet man who buys her last slice reviews other bakeries. The one rating he will not write sends her looking into an old recipe.",
+      "localizations": {
+        "en-US": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep01-poster-e23366a212c0.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep01-banner-446d7cd3c0a7.jpg"
+        },
+        "tr-TR": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep01-poster-e23366a212c0.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep01-banner-446d7cd3c0a7.jpg",
+          "title": "Rose’un Pastanesinde Gece"
+        }
+      },
+      "episodes": [
+        {
+          "number": 1,
+          "title": "The Last Slice",
+          "publishedAt": "2026-12-07T10:47:28Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep01-cover-43aca501dcf4.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep01-en-055e421b8c5d.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep01-en-055e421b8c5d.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep01-en-US-343b764db4bf.vtt",
+              "title": "The Last Slice"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep01-tr-e67920e23c20.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep01-tr-TR-0614df4646d4.vtt",
+              "title": "Son Dilim"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/after-hours-at-roses-ep01-hls-49fcee72acdd/master.m3u8"
+        }
+      ]
+    },
     {
       "id": "saltwater-ledger",
       "title": "The Saltwater Ledger",
