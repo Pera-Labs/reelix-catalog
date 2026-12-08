@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T06:57:38Z",
+  "updatedAt": "2026-12-08T07:47:24Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -25,6 +25,55 @@
     }
   ],
   "series": [
+    {
+      "id": "the-second-invitation",
+      "title": "The Second Invitation",
+      "categories": [
+        "romance"
+      ],
+      "poster": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep01-poster-ca8b9760fbaf.jpg",
+      "hero": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep01-banner-1f9b76fa8941.jpg",
+      "palette": [
+        "#202C27",
+        "#E9A96C"
+      ],
+      "tagline": "Two invitations sent the same guests to different places.",
+      "synopsis": "A calligrapher finds two invitations for her childhood friend’s wedding. The place printed on the second card brings their families back to an old promise.",
+      "localizations": {
+        "en-US": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep01-poster-ca8b9760fbaf.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep01-banner-1f9b76fa8941.jpg"
+        },
+        "tr-TR": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep01-poster-ca8b9760fbaf.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep01-banner-1f9b76fa8941.jpg",
+          "title": "İkinci Davetiye"
+        }
+      },
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Two Invitations",
+          "publishedAt": "2026-12-08T07:47:24Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep01-cover-752c575f4c90.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep01-en-5d2628f2644f.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep01-en-5d2628f2644f.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep01-en-US-cb6ab0340a71.vtt",
+              "title": "Two Invitations"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep01-tr-f1d06578fb11.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep01-tr-TR-48eb6d9cd547.vtt",
+              "title": "İki Davetiye"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep01-hls-3433d5724096/master.m3u8"
+        }
+      ]
+    },
     {
       "id": "a-minute-before-closing",
       "title": "A Minute Before Closing",
