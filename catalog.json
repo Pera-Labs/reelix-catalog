@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T13:35:04Z",
+  "updatedAt": "2026-12-08T13:45:10Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -25,6 +25,55 @@
     }
   ],
   "series": [
+    {
+      "id": "notarized-in-pencil",
+      "title": "Notarized in Pencil",
+      "categories": [
+        "thriller"
+      ],
+      "poster": "https://pera-labs.github.io/reelix-catalog/media/notarized-in-pencil-ep01-poster-c55f33f2c040.jpg",
+      "hero": "https://pera-labs.github.io/reelix-catalog/media/notarized-in-pencil-ep01-banner-0145ea0d0392.jpg",
+      "palette": [
+        "#202C27",
+        "#E9A96C"
+      ],
+      "tagline": "Three estates share one signature.",
+      "synopsis": "A notary finds the same penciled signature on three unrelated estate documents, then learns that every original page has disappeared.",
+      "localizations": {
+        "en-US": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/notarized-in-pencil-ep01-poster-c55f33f2c040.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/notarized-in-pencil-ep01-banner-0145ea0d0392.jpg"
+        },
+        "tr-TR": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/notarized-in-pencil-ep01-poster-c55f33f2c040.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/notarized-in-pencil-ep01-banner-0145ea0d0392.jpg",
+          "title": "Kurşun Kalemle Onay"
+        }
+      },
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Three Identical Signatures",
+          "publishedAt": "2026-12-08T13:45:10Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/notarized-in-pencil-ep01-cover-293d7f1400eb.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/notarized-in-pencil-ep01-en-e47afc7af904.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/notarized-in-pencil-ep01-en-e47afc7af904.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/notarized-in-pencil-ep01-en-US-8502a23cdb1e.vtt",
+              "title": "Three Identical Signatures"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/notarized-in-pencil-ep01-tr-782e3b3fe15c.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/notarized-in-pencil-ep01-tr-TR-19cba17e0633.vtt",
+              "title": "Üç Aynı İmza"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/notarized-in-pencil-ep01-hls-d7760b2c47bf/master.m3u8"
+        }
+      ]
+    },
     {
       "id": "apartment-b-no-blue",
       "title": "Apartment B, No Blue",
