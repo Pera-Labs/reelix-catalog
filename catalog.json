@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T08:42:12Z",
+  "updatedAt": "2026-12-08T10:05:01Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -92,6 +92,27 @@
             }
           },
           "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep02-hls-ae21a62e1419/master.m3u8"
+        },
+        {
+          "number": 3,
+          "title": "The Blank Proof",
+          "publishedAt": "2026-12-08T10:05:01Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep03-cover-8ee36c873463.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep03-en-1cab5199bf39.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep03-en-1cab5199bf39.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep03-en-US-9b85faa7befa.vtt",
+              "title": "The Blank Proof"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep03-tr-06d9787612c7.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep03-tr-TR-32d82eb10083.vtt",
+              "title": "Boş Taslak"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep03-hls-387813066bf9/master.m3u8"
         }
       ]
     },
