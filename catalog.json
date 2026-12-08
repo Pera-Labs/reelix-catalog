@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T10:05:01Z",
+  "updatedAt": "2026-12-08T10:41:27Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -25,6 +25,55 @@
     }
   ],
   "series": [
+    {
+      "id": "apartment-b-no-blue",
+      "title": "Apartment B, No Blue",
+      "categories": [
+        "thriller"
+      ],
+      "poster": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep01-poster-8d33832ac745.jpg",
+      "hero": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep01-banner-43049f3cac29.jpg",
+      "palette": [
+        "#202C27",
+        "#E9A96C"
+      ],
+      "tagline": "Each delivery is for a blue door.",
+      "synopsis": "A courier keeps finding parcels for the former blue door of a white apartment. A shared return mark takes her to the shop downstairs.",
+      "localizations": {
+        "en-US": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep01-poster-8d33832ac745.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep01-banner-43049f3cac29.jpg"
+        },
+        "tr-TR": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep01-poster-8d33832ac745.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep01-banner-43049f3cac29.jpg",
+          "title": "B Dairesi, Mavi Değil"
+        }
+      },
+      "episodes": [
+        {
+          "number": 1,
+          "title": "The Third Parcel",
+          "publishedAt": "2026-12-08T10:41:27Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep01-cover-373c1c3ce022.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep01-en-dd3d98dd2f09.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep01-en-dd3d98dd2f09.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep01-en-US-3d5ebcc2f146.vtt",
+              "title": "The Third Parcel"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep01-tr-5ff04bbd5208.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep01-tr-TR-927090baf434.vtt",
+              "title": "Üçüncü Paket"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep01-hls-74b232728541/master.m3u8"
+        }
+      ]
+    },
     {
       "id": "the-second-invitation",
       "title": "The Second Invitation",
