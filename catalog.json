@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T12:27:37Z",
+  "updatedAt": "2026-12-08T13:35:04Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -92,6 +92,27 @@
             }
           },
           "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep02-hls-d5b087dfa70d/master.m3u8"
+        },
+        {
+          "number": 3,
+          "title": "A Sample of Blue",
+          "publishedAt": "2026-12-08T13:35:04Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep03-cover-27a260a59cfb.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep03-en-436b7b36f5d1.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep03-en-436b7b36f5d1.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep03-en-US-819adbfccb42.vtt",
+              "title": "A Sample of Blue"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep03-tr-2ff981d007fa.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep03-tr-TR-b3bac2217e11.vtt",
+              "title": "Bir Mavi Boya Örneği"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep03-hls-d0f43acf44a9/master.m3u8"
         }
       ]
     },
