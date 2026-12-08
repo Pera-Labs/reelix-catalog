@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T18:47:36Z",
+  "updatedAt": "2026-12-08T06:24:04Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -25,6 +25,76 @@
     }
   ],
   "series": [
+    {
+      "id": "a-minute-before-closing",
+      "title": "A Minute Before Closing",
+      "categories": [
+        "thriller"
+      ],
+      "poster": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep01-poster-09e03f127928.jpg",
+      "hero": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep01-banner-50c8e625e2a5.jpg",
+      "palette": [
+        "#202C27",
+        "#E9A96C"
+      ],
+      "tagline": "The last return came from a room sealed for seven years.",
+      "synopsis": "An archivist gets a last-minute book return from a room sealed since a flood. A fresh label leads her back to a record the library tried to bury.",
+      "localizations": {
+        "en-US": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep01-poster-09e03f127928.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep01-banner-50c8e625e2a5.jpg"
+        },
+        "tr-TR": {
+          "posterUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep01-poster-09e03f127928.jpg",
+          "bannerUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep01-banner-50c8e625e2a5.jpg",
+          "title": "Kapanışa Bir Dakika"
+        }
+      },
+      "episodes": [
+        {
+          "number": 1,
+          "title": "The Return Slot",
+          "publishedAt": "2026-12-08T06:24:04Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep01-cover-ea5fbf51658e.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep01-en-20e572ff336e.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep01-en-20e572ff336e.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep01-en-US-3566ccfb436c.vtt",
+              "title": "The Return Slot"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep01-tr-a2e711420774.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep01-tr-TR-c3a66c6b51b6.vtt",
+              "title": "İade Yuvası"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep01-hls-cb4c1569fa59/master.m3u8"
+        },
+        {
+          "number": 2,
+          "title": "Printed Today",
+          "publishedAt": "2026-12-08T06:24:04Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep02-cover-6444078fa110.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep02-en-33af8049e695.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep02-en-33af8049e695.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep02-en-US-9fb8b628337f.vtt",
+              "title": "Printed Today"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep02-tr-a0ec028a6b52.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep02-tr-TR-dff5f4afb088.vtt",
+              "title": "Bugün Basılmış"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep02-hls-c654c272099d/master.m3u8"
+        }
+      ]
+    },
     {
       "id": "paper-lantern-lease",
       "title": "The Paper Lantern Lease",
