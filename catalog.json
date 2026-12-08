@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T06:24:04Z",
+  "updatedAt": "2026-12-08T06:57:38Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -92,6 +92,27 @@
             }
           },
           "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep02-hls-c654c272099d/master.m3u8"
+        },
+        {
+          "number": 3,
+          "title": "My Staff ID",
+          "publishedAt": "2026-12-08T06:57:38Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep03-cover-4b2a00eb09eb.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep03-en-7d80420f3bde.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep03-en-7d80420f3bde.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep03-en-US-766df911c1e5.vtt",
+              "title": "My Staff ID"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep03-tr-2aae40453d4a.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep03-tr-TR-c4accf072cd2.vtt",
+              "title": "Benim Personel Kimliğim"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/a-minute-before-closing-ep03-hls-b552d77cf1a0/master.m3u8"
         }
       ]
     },
