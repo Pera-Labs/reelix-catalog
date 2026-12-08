@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T07:47:24Z",
+  "updatedAt": "2026-12-08T08:42:12Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -71,6 +71,27 @@
             }
           },
           "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep01-hls-3433d5724096/master.m3u8"
+        },
+        {
+          "number": 2,
+          "title": "Linden Hall",
+          "publishedAt": "2026-12-08T08:42:12Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep02-cover-3744e7d449a8.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep02-en-fc6034459d8b.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep02-en-fc6034459d8b.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep02-en-US-12f1dd2591b7.vtt",
+              "title": "Linden Hall"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep02-tr-dea92becc57e.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep02-tr-TR-b64d0663bd3a.vtt",
+              "title": "Ihlamur Salonu"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/the-second-invitation-ep02-hls-ae21a62e1419/master.m3u8"
         }
       ]
     },
