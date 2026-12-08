@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T10:41:27Z",
+  "updatedAt": "2026-12-08T12:27:37Z",
   "featuredId": "the-funeral-guest",
   "categories": [
     {
@@ -71,6 +71,27 @@
             }
           },
           "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep01-hls-74b232728541/master.m3u8"
+        },
+        {
+          "number": 2,
+          "title": "One Sender",
+          "publishedAt": "2026-12-08T12:27:37Z",
+          "durationSec": 37,
+          "cover": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep02-cover-de8e6830af29.jpg",
+          "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep02-en-7836e3569f67.mp4",
+          "localizations": {
+            "en-US": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep02-en-7836e3569f67.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep02-en-US-261718ed6b19.vtt",
+              "title": "One Sender"
+            },
+            "tr-TR": {
+              "videoUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep02-tr-d718e5e0b5e5.mp4",
+              "subtitlesUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep02-tr-TR-87ecc5578ef3.vtt",
+              "title": "Tek Gönderen"
+            }
+          },
+          "hlsUrl": "https://pera-labs.github.io/reelix-catalog/media/apartment-b-no-blue-ep02-hls-d5b087dfa70d/master.m3u8"
         }
       ]
     },
